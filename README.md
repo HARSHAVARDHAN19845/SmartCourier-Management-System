@@ -2,6 +2,7 @@
 
 **Platform:** Pega 24.2 (Constellation)
 
+[Download Project Zip](https://drive.google.com/file/d/1tmuJCLYc7lBJO7udIt5PjX2E6ARYqmJ_/view?usp=sharing)  <!-- Top link for visibility -->
 ## Project Overview
 
 The **SmartCourier Management System** is a courier distribution application developed on Pega Constellation 24.2. It handles the end-to-end lifecycle of courier requests, from user registration to final delivery, with automated approvals, notifications, and role-based workflows.
@@ -86,3 +87,6 @@ Register/Login → Accept Terms → Enter Sender & Receiver Details → Add Orde
 * Status updates are automated for each step.
 
 ---
+## Download Project
+
+You can download the **SmartCourier Management System (Pega)** project zip file from [Google Drive here](https://drive.google.com/file/d/1tmuJCLYc7lBJO7udIt5PjX2E6ARYqmJ_/view?usp=sharing).  <!-- Bottom detailed section -->
